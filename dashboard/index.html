@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>
+Low Power ALU
+</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>
+
+⚡ Low-Power ALU Dashboard
+
+</h1>
+
+<input id="a"
+placeholder="Operand A">
+
+<input id="b"
+placeholder="Operand B">
+
+<select id="op">
+
+<option value="0">
+ADD
+</option>
+
+<option value="1">
+SUB
+</option>
+
+<option value="2">
+AND
+</option>
+
+<option value="3">
+OR
+</option>
+
+<option value="4">
+XOR
+</option>
+
+<option value="5">
+NOT
+</option>
+
+<option value="6">
+SHIFT LEFT
+</option>
+
+<option value="7">
+SHIFT RIGHT
+</option>
+
+</select>
+
+
+<button
+onclick="runALU()">
+
+Run
+
+</button>
+
+<div class="card">
+
+<h2>
+
+Result:
+<span id="result">
+
+0
+
+</span>
+
+</h2>
+
+<p>
+
+Zero Flag:
+
+<span id="zero">
+
+0
+
+</span>
+
+</p>
+
+</div>
+
+</div>
+
+<script src="script.js">
+
+</script>
+
+</body>
+
+</html>
